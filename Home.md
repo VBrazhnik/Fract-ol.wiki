@@ -1,4 +1,4 @@
-# Fract-ol Cookbook
+# Fract'ol Cookbook
 
 ### 1. [Введение](Введение)
 
